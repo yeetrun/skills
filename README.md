@@ -9,7 +9,7 @@ This repo ships one broad skill:
 |-------|---------|
 | `yeet` | Product guidance, workflow selection, and troubleshooting for `yeet` and `catch` |
 
-The `references/` directory holds compact companion notes for workflow and troubleshooting guidance.
+The `references/` directory holds compact companion notes for boundaries, source lookup, workflows, and troubleshooting guidance.
 
 ## Install
 
