@@ -1,6 +1,6 @@
 ---
 name: yeet
-description: Use when working with yeet or catch: installation, configuration, command selection, workflow guidance, or troubleshooting for the personal homelab deployment tool. Retrieval-first: prefer ~/code/yeet/website and ~/code/yeet over stale embedded knowledge.
+description: "Use when working with yeet or catch: installation, configuration, command selection, workflow guidance, or troubleshooting for the personal homelab deployment tool. Retrieval-first: prefer ~/code/yeet/website and ~/code/yeet over stale embedded knowledge."
 ---
 
 # Yeet
