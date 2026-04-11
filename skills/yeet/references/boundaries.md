@@ -4,6 +4,9 @@ Supplemental notes for `skills/yeet/SKILL.md`. Use these as a quick reminder
 about the host model and the places where advice needs an explicit assumption
 check.
 
+`yeet` is personal homelab tooling, so these notes assume the author's own
+hosts, network, and trust model unless stated otherwise.
+
 ## Host Model
 
 - `machine host`: the SSH target that `yeet init` prepares.
@@ -17,6 +20,8 @@ check.
 - Call out when a recommendation assumes `catch` can run services as root.
 - Call out when a workflow depends on the lab's registry, DNS, or networking
   conventions.
+- Call out when advice depends on environment-specific assumptions from that
+  personal homelab setup.
 
 ## Answering Guidance
 
