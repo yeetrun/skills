@@ -4,8 +4,8 @@ Supplemental notes for `skills/yeet/SKILL.md`. Use these as a quick reminder
 about the host model and the places where advice needs an explicit assumption
 check.
 
-`yeet` is personal homelab tooling, so these notes assume the author's own
-hosts, network, and trust model unless stated otherwise.
+`yeet` is personal homelab tooling, so these notes assume a private lab
+environment unless stated otherwise.
 
 ## Host Model
 
