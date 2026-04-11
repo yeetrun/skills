@@ -1,28 +1,26 @@
 # Yeet Boundaries
 
-## Product Stance
+Supplemental notes for `skills/yeet/SKILL.md`. Use these as a quick reminder
+about the host model and the places where advice needs an explicit assumption
+check.
 
-- `yeet` is personal homelab tooling.
-- The project is optimized for the author's own hosts, network, and trust
-  model.
-- Advice should stay grounded in that context instead of promising generic
-  deployment-tool behavior.
+## Host Model
 
-## Terminology
+- `machine host`: the SSH target that `yeet init` prepares.
+- `catch host`: the daemon-side host label used by `yeet run <svc>@<host>` and
+  `CATCH_HOST`.
+- `yeet` runs on the workstation; `catch` runs on the remote host.
 
-- `yeet`: the client CLI run from the workstation
-- `catch`: the remote service manager / daemon on hosts
-- machine host: the SSH target used by `yeet init`
-- catch host: the host name used by `yeet run <svc>@<host>` and `CATCH_HOST`
+## Assumption Checks
 
-## Operating Assumptions
+- Call out when a workflow depends on Tailscale being present and healthy.
+- Call out when a recommendation assumes `catch` can run services as root.
+- Call out when a workflow depends on the lab's registry, DNS, or networking
+  conventions.
 
-- Tailscale is central to the normal workflow.
-- Services managed by `catch` may run as root.
-- Some flows assume internal registry and homelab networking conventions.
+## Answering Guidance
 
-## Response Rules
-
-- Warn when a recommendation depends on environment-specific assumptions.
-- Keep `yeet` and `catch` responsibilities distinct.
-- Prefer documented `yeet` workflows over invented abstractions.
+- Keep `yeet` and `catch` responsibilities distinct in explanations.
+- Prefer the documented `yeet` workflow before inventing a new abstraction.
+- If portability or multi-tenant behavior is asked about, treat it as an open
+  question unless the docs or code explicitly cover it.
