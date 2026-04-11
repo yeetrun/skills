@@ -20,15 +20,15 @@
 
 ## Useful Docs
 
-- `~/code/yeet/website/docs/operations/troubleshooting.mdx`
-- `~/code/yeet/website/docs/operations/workflows.mdx`
-- `~/code/yeet/website/docs/cli/yeet-cli.mdx`
-- `~/code/yeet/website/docs/cli/catch-cli.mdx`
+- `https://yeetrun.com/docs/operations/troubleshooting`
+- `https://yeetrun.com/docs/operations/workflows`
+- `https://yeetrun.com/docs/cli/yeet-cli`
+- `https://yeetrun.com/docs/cli/catch-cli`
 
 ## Useful Code Areas
 
-- `~/code/yeet/cmd/yeet`
-- `~/code/yeet/cmd/catch`
-- `~/code/yeet/pkg/yeet`
-- `~/code/yeet/pkg/catch`
-- `~/code/yeet/pkg/svc`
+- `https://github.com/yeetrun/yeet/tree/main/cmd/yeet`
+- `https://github.com/yeetrun/yeet/tree/main/cmd/catch`
+- `https://github.com/yeetrun/yeet/tree/main/pkg/yeet`
+- `https://github.com/yeetrun/yeet/tree/main/pkg/catch`
+- `https://github.com/yeetrun/yeet/tree/main/pkg/svc`
