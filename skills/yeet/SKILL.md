@@ -15,7 +15,8 @@ Use these sources in this order:
 1. `~/code/yeet/website` for product docs, workflows, concepts, and CLI docs
 2. `~/code/yeet` for implementation details, behavior verification, and code
    paths
-3. `skills/yeet/references/` in this repo for quick orientation only
+3. repo-local reference notes for this skill, when present, for quick
+   orientation only
 
 If the docs and implementation appear to disagree, treat the local codebase as
 the final authority for current behavior and say so explicitly.
@@ -114,9 +115,7 @@ Bias toward these areas:
 
 ## Local References
 
-Use these files for quick orientation:
-
-- `references/boundaries.md`
-- `references/source-map.md`
-- `references/workflows.md`
-- `references/troubleshooting.md`
+Use repo-local reference notes only when they are actually present in this
+skill. Treat them as optional orientation material. If a
+`skills/yeet/references/` directory is added later, do not let it override
+`~/code/yeet/website` or `~/code/yeet`.
