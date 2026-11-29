@@ -1,31 +1,15 @@
 # Yeet Skills
 
-Agent Skills for [`yeet`](https://github.com/yeetrun/yeet), the personal
-homelab service manager built around Tailscale RPC.
+Agent guidance for [Yeet](https://github.com/yeetrun/yeet-os), a tool for
+running services and VMs on your own servers.
 
 `yeet` runs from the workstation and `catch` runs on homelab hosts. Together
 they handle install, deploy, inspect, and troubleshooting workflows for the
 author's lab setup.
 
-This repository is not the `yeet` CLI itself. It ships the `yeet` skill for AI
-coding tools that support `npx skills`.
-
-## Learn More About yeet
-
-- Website: [yeetrun.com](https://yeetrun.com)
-- Docs: [yeetrun.com/docs](https://yeetrun.com/docs)
-- Source: [github.com/yeetrun/yeet](https://github.com/yeetrun/yeet)
-
-## What This Repo Provides
-
-This repo currently ships one broad skill:
-
-| Skill | Purpose |
-|-------|---------|
-| `yeet` | Installation guidance, workflow selection, boundaries, and troubleshooting for `yeet` and `catch` |
-
-The `references/` directory holds compact companion notes for source lookup,
-workflow guidance, troubleshooting, and product boundaries.
+The skill calls `yeet skill show` to read the guide shipped with the installed
+CLI. Older clients can use their built-in help and the documentation listed in
+the skill.
 
 ## Install The Skill
 
@@ -35,11 +19,7 @@ workflow guidance, troubleshooting, and product boundaries.
 npx skills add yeetrun/skills --skill yeet
 ```
 
-This installs guidance for supported AI tools. It does **not** install the
-`yeet` CLI itself.
-
-If you want the actual `yeet` binary, use the install guide on
-[yeetrun.com/docs/getting-started/installation](https://yeetrun.com/docs/getting-started/installation).
+Install the CLI separately using the [Yeet OS installation guide](https://github.com/yeetrun/yeet-os/blob/main/README.md#deploy-your-first-app).
 
 ### Local checkout
 
@@ -53,7 +33,6 @@ npx skills add /path/to/yeet-skills --skill yeet
 skills/
   yeet/
     SKILL.md
-    references/
 ```
 
 ## License
